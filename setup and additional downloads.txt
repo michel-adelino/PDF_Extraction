@@ -1,0 +1,38 @@
+
+
+Additional Downloads and Setup
+
+1. Tesseract OCR: 
+
+   - Download and install Tesseract OCR from: https://github.com/UB-Mannheim/tesseract/wiki
+   - Add the Tesseract installation directory to your system's PATH environment variable.
+
+2. Poppler:
+
+   - Download Poppler for Windows from: https://github.com/oschwartz10612/poppler-windows/releases/
+   - Extract the downloaded zip file.
+   - Update the `POPPLER_PATH` variable in the script with the path to the Poppler `bin` directory.
+
+3. Java Runtime Environment (JRE):
+
+   - Required for tabula-py.
+   - Download and install the latest version from: https://www.java.com/en/download/
+
+
+4.  Add to enverionment variables PATH
+
+
+
+Installation Steps
+
+1. Create a new virtual environment (recommended):
+
+  
+
+2. install all packages by running :
+ 
+    pip install -r requirements.txt
+  
+
+3. Ensure Tesseract, Poppler, and Java are properly installed and their paths are set correctly.
+
